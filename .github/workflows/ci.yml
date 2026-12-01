@@ -108,7 +108,7 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
-      - uses: imranismail/setup-kustomize@v2
+      - uses: imranismail/setup-kustomize@v3
       - name: Pin staging to the signed digest (GitOps commit)
         run: |
           cd k8s/overlays/staging
@@ -133,7 +133,7 @@ jobs:
     permissions: {contents: write}
     steps:
       - uses: actions/checkout@v4
-      - uses: imranismail/setup-kustomize@v2
+      - uses: imranismail/setup-kustomize@v3
       - name: Pin production to the same digest
         run: |
           cd k8s/overlays/prod
